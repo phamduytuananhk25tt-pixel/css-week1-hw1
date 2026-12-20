@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 200 252">
+  <defs>
+    <g id="leaf">
+      <path d="M0 0Q-19-11-14-32L-11-30Q-11-40 4-59Q5-42 10-34L7-35Q22-15 0 0" fill="currentColor"/>
+      <path d="M1-2Q-9-26 4-59Q4-30 6-21Z" fill="#fff9c9" opacity=".14"/>
+      <path d="M0 1Q-7-21 3-53M-2-12L6-25M-3-20L-11-31M-1-36L-6-41" fill="none" stroke="#dce1aa" stroke-width=".95"/>
+    </g>
+    <g id="floret">
+      <path d="M0 0C-3-5-23-10-19-24Q-15-37-6-34Q-3-38 0-31C5-36 12-33 15-26C22-11 6-7 0 0Z" fill="#fffdf4" stroke="#cfc6a7" stroke-width=".9"/>
+      <path d="M0-3Q-7-19-5-30L0-12L4-25L3-6" fill="#ecdcc3" opacity=".65"/>
+    </g>
+    <g id="flower">
+      <use xlink:href="#floret"/>
+      <use xlink:href="#floret" transform="rotate(72)"/>
+      <use xlink:href="#floret" transform="rotate(144)"/>
+      <use xlink:href="#floret" transform="rotate(216)"/>
+      <use xlink:href="#floret" transform="rotate(288)"/>
+      <circle r="10.8" fill="#f6d274"/>
+      <g stroke="#bd741e" stroke-linecap="round" stroke-width="2" stroke-dasharray="1 4" fill="none">
+        <circle r="8.3"/><circle r="5"/><circle r="2"/>
+      </g>
+    </g>
+  </defs>
+  <path fill="none" stroke="#62643a" stroke-linecap="round" stroke-width="3.7" d="M19 240Q89 157 155 44M58 193Q124 167 157 133M93 142Q91 82 76 65M121 97Q159 84 185 82M34 218Q49 182 41 143M37 219Q106 206 134 175"/>
+  <use xlink:href="#leaf" color="#768544" transform="translate(142 66) rotate(-12)"/>
+  <use xlink:href="#leaf" color="#485d37" transform="translate(137 79) rotate(56) scale(.96)"/>
+  <use xlink:href="#leaf" color="#6b7c45" transform="translate(98 139) rotate(-17) scale(1.23)"/>
+  <use xlink:href="#leaf" color="#425d3b" transform="translate(117 100) rotate(-8) scale(.91)"/>
+  <use xlink:href="#leaf" color="#7f8e4e" transform="translate(88 96) rotate(-50) scale(.85)"/>
+  <use xlink:href="#leaf" color="#627d3c" transform="translate(105 169) rotate(28) scale(1.14)"/>
+  <use xlink:href="#leaf" color="#4d643a" transform="translate(128 154) rotate(87) scale(.9)"/>
+  <use xlink:href="#leaf" color="#668348" transform="translate(76 210) rotate(92) scale(1.15)"/>
+  <use xlink:href="#leaf" color="#829151" transform="translate(38 198) rotate(-31) scale(1.03)"/>
+  <use xlink:href="#leaf" color="#3e5937" transform="translate(44 189) rotate(7) scale(1.38)"/>
+  <use xlink:href="#leaf" color="#49673f" transform="translate(56 205) rotate(55) scale(.94)"/>
+  <use xlink:href="#leaf" color="#93a360" transform="translate(32 221) rotate(111) scale(.74)"/>
+  <use xlink:href="#flower" transform="translate(162 39) rotate(10) scale(.56)"/>
+  <use xlink:href="#flower" transform="translate(143 122) rotate(23) scale(.87)"/>
+  <use xlink:href="#flower" transform="translate(80 140) rotate(-11) scale(1.15)"/>
+  <use xlink:href="#flower" transform="translate(113 183) rotate(32) scale(.63)"/>
+  <path fill="#e8aea0" stroke="#a66757" d="M76 69Q57 64 67 49Q80 48 76 69M181 84Q182 68 196 72Q199 82 181 84"/>
+</svg>
