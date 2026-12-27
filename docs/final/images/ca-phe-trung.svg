@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <title>Egg coffee in a bowl of hot water</title>
+  <rect width="600" height="600" fill="#6b3a6e"/>
+  <circle cx="300" cy="270" r="215" fill="#8b558d"/>
+  <rect y="470" width="600" height="130" fill="#3f1f42"/>
+  <ellipse cx="300" cy="528" rx="190" ry="16" fill="#2a1710" opacity="0.22"/>
+  <path d="M110 372 H490 Q484 520 372 520 H228 Q116 520 110 372 Z" fill="#fdf3e3"/>
+  <path d="M420 372 H490 Q484 520 372 520 H340 Q412 500 420 372 Z" fill="#e2d2b6"/>
+  <ellipse cx="300" cy="372" rx="190" ry="34" fill="#e2d2b6"/>
+  <ellipse cx="300" cy="376" rx="172" ry="26" fill="#9fd3dc"/>
+  <path d="M190 250 H410 Q408 392 356 392 H244 Q192 392 190 250 Z" fill="#ffffff"/>
+  <path d="M352 250 H410 Q408 392 356 392 H326 Q352 360 352 250 Z" fill="#dfe6ea"/>
+  <path d="M408 276 q58 -6 54 38 q-4 40 -66 36" fill="none" stroke="#ffffff" stroke-width="18"/>
+  <ellipse cx="300" cy="250" rx="110" ry="26" fill="#ffffff"/>
+  <path d="M200 250 Q204 206 252 214 Q268 176 312 196 Q352 180 366 214 Q402 214 400 250 Q396 272 300 272 Q204 272 200 250 Z" fill="#ffd257"/>
+  <path d="M224 246 Q236 226 262 234 M290 222 Q316 210 332 228 M318 252 Q346 236 372 246" fill="none" stroke="#fff0b8" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="268" cy="250" r="4" fill="#5a2f1c"/>
+  <circle cx="282" cy="240" r="4" fill="#5a2f1c"/>
+  <circle cx="300" cy="246" r="4" fill="#5a2f1c"/>
+  <circle cx="312" cy="236" r="4" fill="#5a2f1c"/>
+  <circle cx="290" cy="258" r="4" fill="#5a2f1c"/>
+  <circle cx="330" cy="212" r="4" fill="#5a2f1c"/>
+  <path d="M196 440 Q300 470 404 440" fill="none" stroke="#6b3a6e" stroke-width="7" stroke-linecap="round"/>
+  <path transform="translate(252 170) scale(0.7)" d="M0 0 C-26 -30 26 -56 0 -90 C-20 -116 14 -132 4 -156" fill="none" stroke="#ffffff" stroke-width="10" stroke-linecap="round" opacity="0.75"/>
+  <path transform="translate(338 166) scale(0.8)" d="M0 0 C-26 -30 26 -56 0 -90 C-20 -116 14 -132 4 -156" fill="none" stroke="#ffffff" stroke-width="10" stroke-linecap="round" opacity="0.75"/>
+</svg>

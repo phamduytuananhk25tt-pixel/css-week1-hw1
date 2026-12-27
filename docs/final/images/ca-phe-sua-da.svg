@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <title>Iced milk coffee</title>
+  <rect width="600" height="600" fill="#e8553a"/>
+  <circle cx="300" cy="270" r="215" fill="#f27a5c"/>
+  <rect y="470" width="600" height="130" fill="#8f2a1b"/>
+  <ellipse cx="300" cy="528" rx="120" ry="16" fill="#2a1710" opacity="0.22"/>
+  <g transform="translate(330 500) rotate(11)"><rect x="-6" y="-410" width="12" height="410" rx="6" fill="#d9dfe3"/><rect x="1" y="-406" width="4" height="402" rx="2" fill="#aab4bb"/></g>
+  <clipPath id="inside"><path d="M185.0 150 L415.0 150 L388.0 503 Q388.0 525 366.0 525 L234.0 525 Q212.0 525 212.0 503 Z"/></clipPath>
+  <path d="M185.0 150 L415.0 150 L388.0 503 Q388.0 525 366.0 525 L234.0 525 Q212.0 525 212.0 503 Z" fill="#ffffff" opacity=".28"/>
+  <g clip-path="url(#inside)">
+    <path d="M185.0 205 Q242.5 197 300 205 T415.0 205 V525 H185.0 Z" fill="#3b1d12"/>
+    <path d="M185.0 395 Q242.5 385 300 395 T415.0 395 V525 H185.0 Z" fill="#8a5431"/>
+    <path d="M185.0 445 Q242.5 437 300 445 T415.0 445 V525 H185.0 Z" fill="#fff4dc"/>
+    <g transform="translate(255 225) rotate(-14)" opacity="0.6"><rect x="-33.0" y="-33.0" width="66" height="66" rx="10" fill="#ffffff"/><rect x="-24.0" y="-24.0" width="48" height="48" rx="6" fill="#dcebf0"/></g>
+    <g transform="translate(338 238) rotate(18)" opacity="0.6"><rect x="-31.0" y="-31.0" width="62" height="62" rx="10" fill="#ffffff"/><rect x="-22.0" y="-22.0" width="44" height="44" rx="6" fill="#dcebf0"/></g>
+    <g transform="translate(292 300) rotate(34)" opacity="0.5"><rect x="-30.0" y="-30.0" width="60" height="60" rx="10" fill="#ffffff"/><rect x="-21.0" y="-21.0" width="42" height="42" rx="6" fill="#dcebf0"/></g>
+    <g transform="translate(352 330) rotate(-8)" opacity="0.35"><rect x="-26.0" y="-26.0" width="52" height="52" rx="10" fill="#ffffff"/><rect x="-17.0" y="-17.0" width="34" height="34" rx="6" fill="#dcebf0"/></g>
+    <path d="M207.0 150 L233.0 150 L252.0 525 L232.0 525 Z" fill="#ffffff" opacity=".3"/>
+  </g>
+  <path d="M185.0 150 L415.0 150 L388.0 503 Q388.0 525 366.0 525 L234.0 525 Q212.0 525 212.0 503 Z" fill="none" stroke="#ffffff" stroke-width="7" opacity=".85"/>
+</svg>

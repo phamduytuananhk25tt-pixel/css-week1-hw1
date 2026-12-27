@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <title>Bac xiu, milk with a little coffee</title>
+  <rect width="600" height="600" fill="#1f7a78"/>
+  <circle cx="300" cy="270" r="215" fill="#3a9c97"/>
+  <rect y="470" width="600" height="130" fill="#124846"/>
+  <ellipse cx="300" cy="528" rx="120" ry="16" fill="#2a1710" opacity="0.22"/>
+  <clipPath id="inside"><path d="M185.0 170 L415.0 170 L388.0 503 Q388.0 525 366.0 525 L234.0 525 Q212.0 525 212.0 503 Z"/></clipPath>
+  <path d="M185.0 170 L415.0 170 L388.0 503 Q388.0 525 366.0 525 L234.0 525 Q212.0 525 212.0 503 Z" fill="#ffffff" opacity=".28"/>
+  <g clip-path="url(#inside)">
+    <path d="M185.0 215 Q242.5 209 300 215 T415.0 215 V525 H185.0 Z" fill="#5a2f1c"/>
+    <path d="M185.0 262 Q242.5 250 300 262 T415.0 262 V525 H185.0 Z" fill="#b98a5f"/>
+    <path d="M185.0 312 Q242.5 300 300 312 T415.0 312 V525 H185.0 Z" fill="#fff4dc"/>
+    <g transform="translate(248 232) rotate(12)" opacity="0.55"><rect x="-29.0" y="-29.0" width="58" height="58" rx="10" fill="#ffffff"/><rect x="-20.0" y="-20.0" width="40" height="40" rx="6" fill="#dcebf0"/></g>
+    <g transform="translate(330 238) rotate(-18)" opacity="0.55"><rect x="-31.0" y="-31.0" width="62" height="62" rx="10" fill="#ffffff"/><rect x="-22.0" y="-22.0" width="44" height="44" rx="6" fill="#dcebf0"/></g>
+    <path d="M207.0 170 L233.0 170 L252.0 525 L232.0 525 Z" fill="#ffffff" opacity=".3"/>
+  </g>
+  <path d="M185.0 170 L415.0 170 L388.0 503 Q388.0 525 366.0 525 L234.0 525 Q212.0 525 212.0 503 Z" fill="none" stroke="#ffffff" stroke-width="7" opacity=".85"/>
+  <path d="M362 40 L382 46 L330 300 L312 296 Z" fill="#ffc629"/>
+  <path d="M374 43 L382 46 L330 300 L324 298 Z" fill="#d99c00"/>
+</svg>
